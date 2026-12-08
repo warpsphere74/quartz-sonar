@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quartz Sonar</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="how_to_play">HOW TO PLAY</string>
+    <string name="resume">RESUME</string>
+    <string name="pulse">PULSE</string>
+    <string name="mark">MARK</string>
+    <string name="deep_scan">DEEP SCAN</string>
+    <string name="explain">EXPLAIN</string>
+    <string name="hide_proof">HIDE PROOF</string>
+    <string name="show_proof">SHOW PROOF</string>
+
+    <string name="splash_title">QUARTZ SONAR</string>
+    <string name="splash_subtitle">UNDER-ICE SURVEY</string>
+    <string name="splash_loading">LOADING</string>
+    <string name="splash_calibrating">CALIBRATING BEACONS</string>
+
+    <string name="menu_title">QUARTZ SONAR</string>
+    <string name="menu_subtitle">SURVEY STATION</string>
+    <string name="menu_footer">FOUR BEACONS. ONE NUMBER EACH. ONE ANSWER.</string>
+
+    <string name="stat_best_score">BEST SCORE</string>
+    <string name="stat_best_level">BEST LEVEL</string>
+    <string name="stat_shelters">SHELTERS LOGGED</string>
+    <string name="stat_clean_reads">CLEAN READS</string>
+    <string name="stat_accuracy">ACCURACY</string>
+    <string name="stat_pulses">PULSES USED</string>
+    <string name="stat_rank">RANK</string>
+    <string name="stat_probes">PROBES</string>
+
+    <string name="level_fmt">LEVEL %1$d</string>
+    <string name="seed_fmt">SEED %1$d</string>
+    <string name="probe_fmt">%1$d / %2$d</string>
+    <string name="menu_level_fmt">LEVEL %1$d - %2$d SHELTERS</string>
+    <string name="beacon_tag_fmt">B%1$d</string>
+    <string name="beacon_reading_fmt">d=%1$d</string>
+    <string name="beacon_unknown">d=?</string>
+    <string name="beacon_area_fmt">AREA %1$d</string>
+    <string name="percent_fmt">%1$d%%</string>
+    <string name="plain_fmt">%1$d</string>
+
+    <string name="hint_pulse">TAP A BEACON TO PULSE - COSTS 1 PROBE</string>
+    <string name="hint_mark">TAP A LIT CELL TO MARK A SHELTER - COSTS 1 PROBE</string>
+    <string name="hint_deep_scan">DEEP SCAN ARMED - TAP A BEACON TO COUNT ITS AREA</string>
+    <string name="readout_empty">NO READINGS YET - PULSE A BEACON</string>
+    <string name="toast_cold_return">COLD RETURN</string>
+    <string name="toast_clean_read">CLEAN READ</string>
+    <string name="toast_refused">THAT CELL IS ALREADY CLEARED</string>
+    <string name="drift_warning">ICE DRIFT - MAKE A MOVE</string>
+    <string name="section_proof">PROOF</string>
+    <string name="section_breakdown">SURVEY LOG</string>
+    <string name="section_survey_points">SURVEY POINTS</string>
+
+    <string name="pause_title">SIGNAL PAUSED</string>
+    <string name="pause_body">THE ICE WAITS.</string>
+
+    <string name="result_all_logged">ALL SHELTERS LOGGED</string>
+    <string name="result_probes_spent">PROBE ALLOWANCE SPENT</string>
+    <string name="result_abandoned">SURVEY ABANDONED</string>
+    <string name="score_shelters_fmt">SHELTERS %1$d x 100</string>
+    <string name="score_clean_fmt">CLEAN READS %1$d x 50</string>
+    <string name="score_probes_fmt">PROBES LEFT %1$d x 25</string>
+
+    <string name="rank_cadet">ICE CADET</string>
+    <string name="rank_mate">SONAR MATE</string>
+    <string name="rank_reader">DEEP READER</string>
+    <string name="rank_master">QUARTZ MASTER</string>
+
+    <string name="proof_on_band_fmt">B%1$d d=%2$d ON BAND</string>
+    <string name="proof_clears_fmt">B%1$d d=%2$d CLEARS ALL ELSE</string>
+    <string name="proof_missed">MISSED - LAST BAND POINTED HERE</string>
+    <string name="proof_cell_fmt">CELL %1$s</string>
+
+    <string name="beacon_north">B1 NORTH DRILL</string>
+    <string name="beacon_west">B2 WEST DRILL</string>
+    <string name="beacon_east">B3 EAST DRILL</string>
+    <string name="beacon_south">B4 SOUTH DRILL</string>
+
+    <string name="htp_title">HOW TO PLAY</string>
+    <string name="htp_pulse_title">1. PULSE</string>
+    <string name="htp_pulse_body">THE NUMBER IS THE DISTANCE TO THE NEAREST SHELTER STILL HIDDEN.</string>
+    <string name="htp_bands_title">2. BANDS</string>
+    <string name="htp_bands_body">CELLS NEARER THAN THE READING ARE COLD. THE RING ITSELF STAYS POSSIBLE.</string>
+    <string name="htp_crossing_title">3. CROSSING</string>
+    <string name="htp_crossing_body">TWO READINGS USUALLY LEAVE TWO CELLS. A THIRD LEAVES ONE.</string>
+    <string name="htp_mark_title">4. MARK</string>
+    <string name="htp_mark_body">A RIGHT MARK LOGS THE SHELTER. A WRONG ONE COSTS THREE PROBES.</string>
+    <string name="htp_prices_title">5. PROBE PRICES</string>
+    <string name="htp_prices_body">PULSE 1 - MARK 1 - WRONG MARK +2 - DEEP SCAN 3 - CLEAN READ REFUNDS 2</string>
+
+    <string name="cd_logo">SURVEY EMBLEM</string>
+    <string name="cd_pause">PAUSE THE SURVEY</string>
+    <string name="cd_shelter">LOGGED SHELTER</string>
+    <string name="cd_beacon_fmt">SURVEY BEACON %1$d</string>
+    <string name="cd_cell_fmt">CELL %1$s</string>
+    <string name="cd_probes_fmt">%1$d PROBES LEFT OF %2$d</string>
+    <string name="cd_marker">QUARTZ MARKER</string>
+    <string name="cd_frost">COLD CELL</string>
+    <string name="cd_gauge">DEPTH GAUGE</string>
+
+    <string name="sd_unknown">UNREAD</string>
+    <string name="sd_cold">CLEARED</string>
+    <string name="sd_band">ON A BAND</string>
+    <string name="sd_crossed">TWO BANDS CROSSING</string>
+    <string name="sd_shelter">SHELTER LOGGED</string>
+    <string name="sd_miss">COLD RETURN</string>
+    <string name="sd_beacon">SURVEY BEACON</string>
+    <string name="sd_already_read">ALREADY READ</string>
+    <string name="sd_already_used">ALREADY USED</string>
+    <string name="sd_active">ACTIVE</string>
+    <string name="sd_inactive">INACTIVE</string>
+</resources>
